@@ -1,6 +1,3 @@
 
-<img width="820" height="37" alt="violetlace" src="https://github.com/user-attachments/assets/0c37a5f3-bc79-496b-a0e4-1ae2d0df3c84" />
-
-wip woahwoahh oh yeahhhhhhhhh
-
+<img width="498" height="281" alt="pjsk-pjsk-anime" src="https://github.com/user-attachments/assets/ecf9090f-975a-4a0b-a222-70387b004926" />
 
