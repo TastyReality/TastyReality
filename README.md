@@ -10,5 +10,4 @@
 <img width="800"  alt="Captura de pantalla 2026-12-16 231200" src="https://github.com/user-attachments/assets/c7562fa8-fdfd-4275-8af6-da2b8a487761" />
 
 
-
-$\color{#F2E0A4}{\text{݁𑣲⋆ she - her ࣪.໒꒱}}$
+### $\color{#F2E0A4}{\text{݁𑣲⋆ she - her ࣪.໒꒱ }}$
